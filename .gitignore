@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+password_history.json
+venv/
+env/
+.DS_Store
+.idea/
+.vscode/
